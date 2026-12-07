@@ -1,0 +1,13 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.next/
+dist/
+build/
+coverage/
+.vercel/
+apps/api/src/generated/prisma/
+
+.git-backup/
+**/.git-backup/
