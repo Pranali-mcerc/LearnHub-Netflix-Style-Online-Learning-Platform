@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+# LearnHub – Netflix-Style Online Learning Platform
+
+LearnHub is a full-stack online learning platform designed to provide an interactive and user-friendly learning experience.
+
+## Features
+
+- User Registration and Secure Login
+- Browse and Enroll in Courses
+- Course and Lesson Management
+- Interactive Quiz System
+- Automatic Quiz Score Calculation
+- Student Dashboard
+- Learning Progress Tracking
+
+## Tech Stack
+
+**Frontend:** Next.js, React, TypeScript, Tailwind CSS
+
+**Backend:** NestJS, Node.js
+
+**Database:** PostgreSQL
+
+**ORM:** Prisma
+
+## Project Structure
+
+```text
+ONLINE LEARNING PLATFORM/
+├── apps/
+│   ├── api/       # NestJS Backend
+│   └── web/       # Next.js Frontend
+├── infra/
+├── package.json
+└── README.md
+```
 
 ## Getting Started
 
-First, run the development server:
+### 1. Clone the repository
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/Pranali-mcerc/LearnHub-Netflix-Style-Online-Learning-Platform.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 2. Install dependencies
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Configure the environment variables and database connection before starting the application.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### 3. Run Backend
 
-## Learn More
+```bash
+cd apps/api
+npm install
+npm run start:dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+### 4. Run Frontend
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Open another terminal:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```bash
+cd apps/web
+npm install
+npm run dev
+```
 
-## Deploy on Vercel
+Open http://localhost:3001 in your browser.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Project Status
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Core learning platform features implemented. Further improvements and enhancements are planned.
+
+## Author
+
+**Pranali M.**
+
+GitHub: [Pranali-mcerc](https://github.com/Pranali-mcerc)
